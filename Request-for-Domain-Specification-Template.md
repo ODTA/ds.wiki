@@ -1,4 +1,5 @@
-```# -Title of RDS-
+```
+# -Title of RDS-
 
 -Authors-
 
@@ -32,4 +33,5 @@ Give a few examples of schema.org types and properties that can be used for the 
 Give a few examples of how schema.org should be extended (i.e., introducing which new types and properties) to cover your need.
 
 > Example:
-> Tourist-Information (TouristInformationCenter) with special office hours outside of regular opening hours: extend „openingHoursSpecification“ with „OfficeHoursSpecifications“```
+> Tourist-Information (TouristInformationCenter) with special office hours outside of regular opening hours: extend „openingHoursSpecification“ with „OfficeHoursSpecifications“
+```
