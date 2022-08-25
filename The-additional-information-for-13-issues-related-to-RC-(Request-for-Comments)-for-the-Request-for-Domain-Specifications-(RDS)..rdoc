@@ -139,98 +139,98 @@ https://user-images.githubusercontent.com/59933743/186424893-93313772-1ba0-411b-
 1.3 Example JSON-LD of data
 
  
-
-{"@graph": [{
-            "@id": "http://onlim.com/entity/genID_e922f5d0-99df-4579-8a65-a1502d9bf63a",
-            "@type": "schema:LodgingBusiness",
-            "schema:address": {
-                "@id": "http://onlim.com/entity/genID_390a0ef7-45ec-425c-a4d9-98ff65c6b1a7",
-                "@type": "schema:PostalAddress",
-                "schema:addressCountry": "Austria",
-                "schema:addressLocality": "Vienna",
-                "schema:postalCode": "1300",
-                "schema:streetAddress": "Einfahrtsstrasse 1- 3"
-            },
-            "schema:availableLanguage": {
-                "@id": "http://onlim.com/entity/genID_fedcf843-4e0d-4eb7-864f-d5b4db6f0754",
-                "@type": "schema:Language",
-                "schema:name": "German, English, Italian, Franch"
-            },
-            "schema:checkinTime": {
-                "@type": "xsd:dateTime",
-                "@value": "2022-01-01T14:00:00.000Z"
-            },
-            "schema:checkoutTime": {
-                "@type": "xsd:dateTime",
-                "@value": "2022-12-31T11:00:00.000Z"
-            },
-            "schema:currenciesAccepted": "EUR, GBP, USD, CHF",
-            "schema:description": "Keeping both our guests and staff safe is one of our biggest priorities. For this reason certain services or amenities may not be available, or only available on request, at this hotel during your stay. For specific information on these restrictions, please contact the hotel directly. We apologize for any inconveniences this may cause. Learn more about what NH Hotel Group is doing to make all our guests, employees and suppliers feel safe by clicking on the link below.",
-            "schema:email": "nhviennaairport@nh-hotels.com",
-            "schema:faxNumber": "+49 30 22388599",
-            "schema:geo": {
-                "@id": "http://onlim.com/entity/genID_68491ac1-374e-4d52-84c2-2bb3ce81f93a",
-                "@type": "schema:GeoCoordinates",
-                "schema:latitude": {
-                    "@type": "xsd:double",
-                    "@value": "48.1216278"
-                },
-                "schema:longitude": {
-                    "@type": "xsd:double",
-                    "@value": "16.5630415"
-                }
-            },
-            "schema:hasMap": {
-                "@type": "xsd:anyURI",
-                "@value": "https://www.google.at/maps/place/Flughafen+Wien,+Einfahrts+Str.+1-3,+1300+Wien/@48.1216278,16.5630415,17z/data=!3m1!4b1!4m5!3m4!1s0x476c55ab46e052ab:0x8ed4a106abc9783e!8m2!3d48.1216278!4d16.5630415"
-            },
-            "schema:image": {
-                "@type": "xsd:anyURI",
-                "@value": "https://img.nh-hotels.net/AYX3/pKyq3/original/F_NH_wien-airport_006_2000x805-0_400.jpg?output-quality=80&resize=1110:*&composite-to=center,center%7C1110:380&background-color=white"
-            },
-            "schema:name": "NH Vienna Airport Conference Center",
-            "schema:paymentAccepted": "Cash, VISA, MASTERCARD",
-            "schema:petsAllowed": "Allowed",
-            "schema:priceRange": "75-400 EUR",
-            "schema:starRating": {
-                "@id": "http://onlim.com/entity/genID_fa244361-73c0-463d-9f9a-bec754ee1fe2",
-                "@type": "schema:Rating",
-                "schema:bestRating": {
-                    "@type": "xsd:double",
-                    "@value": "5"
-                },
-                "schema:description": "Tripadvisor Traveler Rating",
-                "schema:ratingValue": {
-                    "@type": "xsd:double",
-                    "@value": "4.2"
-                },
-                "schema:url": {
-                    "@type": "xsd:anyURI",
-                    "@value": "https://www.nh-hotels.de/hotel/nh-vienna-airport-conference-center/hotelbewertungen"
-                },
-                "schema:worstRating": {
-                    "@type": "xsd:double",
-                    "@value": "1"
-                }
-            },
-            "schema:telephone": "+43 1 701510",
-            "schema:url": {
-                "@type": "xsd:anyURI",
-                "@value": "https://www.nh-hotels.com/hotel/nh-vienna-airport-conference-center"
-            },
-            "ds:compliesWith": {
-                "@id": "https://semantify.it/ds/1ygSIMu-J"
-            }
-        }
-    ],
-    "@context": {
-        "ds": "https://vocab.sti2.at/ds/",
-        "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
-        "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
-        "schema": "https://schema.org/",
-        "sh": "http://www.w3.org/ns/shacl#",
-        "xsd": "http://www.w3.org/2001/XMLSchema#"
-    }}
+(({{"@graph": }))
+          (({[{}))
+            (({"@id": "http://onlim.com/entity/genID_e922f5d0-99df-4579-8a65-a1502d9bf63a",}))
+            (({"@type": "schema:LodgingBusiness",}))
+            (({"schema:address": {}))
+                (({"@id": "http://onlim.com/entity/genID_390a0ef7-45ec-425c-a4d9-98ff65c6b1a7",}))
+                (({"@type": "schema:PostalAddress",}))
+                (({"schema:addressCountry": "Austria",}))
+                (({"schema:addressLocality": "Vienna",}))
+                (({"schema:postalCode": "1300",}))
+                (({"schema:streetAddress": "Einfahrtsstrasse 1- 3"}))
+            (({},}))
+            (({"schema:availableLanguage": {}))
+                (({"@id": "http://onlim.com/entity/genID_fedcf843-4e0d-4eb7-864f-d5b4db6f0754",}))
+                (({"@type": "schema:Language",}))
+                (({"schema:name": "German, English, Italian, Franch"}))
+            (({},}))
+            (({"schema:checkinTime": {}))
+                (({"@type": "xsd:dateTime",}))
+                (({"@value": "2022-01-01T14:00:00.000Z"}))
+            (({},}))
+            (({"schema:checkoutTime": {}))
+                (({"@type": "xsd:dateTime",}))
+                (({"@value": "2022-12-31T11:00:00.000Z"}))
+            (({},}))
+            (({"schema:currenciesAccepted": "EUR, GBP, USD, CHF",}))
+            (({"schema:description": "Keeping both our guests and staff safe is one of our biggest priorities. For this reason certain services or amenities may not be available, or only available on request, at this hotel during your stay. For specific information on these restrictions, please contact the hotel directly. We apologize for any inconveniences this may cause. Learn more about what NH Hotel Group is doing to make all our guests, employees and suppliers feel safe by clicking on the link below.",}))
+            (({"schema:email": "nhviennaairport@nh-hotels.com",}))
+            (({"schema:faxNumber": "+49 30 22388599",}))
+            (({"schema:geo": {}))
+                (({"@id": "http://onlim.com/entity/genID_68491ac1-374e-4d52-84c2-2bb3ce81f93a",}))
+                (({"@type": "schema:GeoCoordinates",}))
+                (({"schema:latitude": {}))
+                    (({"@type": "xsd:double",}))
+                    (({"@value": "48.1216278"}))
+                (({},}))
+                (({"schema:longitude": {}))
+                    (({"@type": "xsd:double",}))
+                    (({"@value": "16.5630415"}))
+                (({}}))
+            (({},}))
+            (({"schema:hasMap": {}))
+                (({"@type": "xsd:anyURI",}))
+                (({"@value": "https://www.google.at/maps/place/Flughafen+Wien,+Einfahrts+Str.+1-3,+1300+Wien/@48.1216278,16.5630415,17z/data=!3m1!4b1!4m5!3m4!1s0x476c55ab46e052ab:0x8ed4a106abc9783e!8m2!3d48.1216278!4d16.5630415"}))
+            (({},}))
+            (({"schema:image": {}))
+                (({"@type": "xsd:anyURI",}))
+                (({"@value": "https://img.nh-hotels.net/AYX3/pKyq3/original/F_NH_wien-airport_006_2000x805-0_400.jpg?output-quality=80&resize=1110:*&composite-to=center,center%7C1110:380&background-color=white"}))
+            (({},}))
+            (({"schema:name": "NH Vienna Airport Conference Center",}))
+            (({"schema:paymentAccepted": "Cash, VISA, MASTERCARD",}))
+            (({"schema:petsAllowed": "Allowed",}))
+            (({"schema:priceRange": "75-400 EUR",}))
+            (({"schema:starRating": {}))
+                (({"@id": "http://onlim.com/entity/genID_fa244361-73c0-463d-9f9a-bec754ee1fe2",}))
+                (({"@type": "schema:Rating",}))
+                (({"schema:bestRating": {}))
+                    (({"@type": "xsd:double",}))
+                    (({"@value": "5"}))
+                (({},}))
+                (({"schema:description": "Tripadvisor Traveler Rating",}))
+                (({"schema:ratingValue": {}))
+                    (({"@type": "xsd:double",}))
+                    (({"@value": "4.2"}))
+                (({},}))
+                (({"schema:url": {}))
+                    (({"@type": "xsd:anyURI",}))
+                    (({"@value": "https://www.nh-hotels.de/hotel/nh-vienna-airport-conference-center/hotelbewertungen"}))
+                (({},}))
+                (({"schema:worstRating": {}))
+                    (({"@type": "xsd:double",}))
+                    (({"@value": "1"}))
+                (({}}))
+            (({},}))
+            (({"schema:telephone": "+43 1 701510",}))
+            (({"schema:url": {}))
+                (({"@type": "xsd:anyURI",}))
+                (({"@value": "https://www.nh-hotels.com/hotel/nh-vienna-airport-conference-center"}))
+            (({},}))
+            (({"ds:compliesWith": {}))
+                (({"@id": "https://semantify.it/ds/1ygSIMu-J"}))
+            (({}}))
+        (({}}))
+    (({],}))
+    (({"@context": {}))
+        (({"ds": "https://vocab.sti2.at/ds/",}))
+        (({"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",}))
+        (({"rdfs": "http://www.w3.org/2000/01/rdf-schema#",}))
+        (({"schema": "https://schema.org/",}))
+        (({"sh": "http://www.w3.org/ns/shacl#",}))
+        (({"xsd": "http://www.w3.org/2001/XMLSchema#"}))
+    (({}}}))
 
  
 2 [RC] Besuchermanagement #4
