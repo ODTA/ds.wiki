@@ -139,8 +139,8 @@ https://user-images.githubusercontent.com/59933743/186424893-93313772-1ba0-411b-
 1.3 Example JSON-LD of data
 
  
-{"@graph": [
-        {
+
+{"@graph": [{
             "@id": "http://onlim.com/entity/genID_e922f5d0-99df-4579-8a65-a1502d9bf63a",
             "@type": "schema:LodgingBusiness",
             "schema:address": {
