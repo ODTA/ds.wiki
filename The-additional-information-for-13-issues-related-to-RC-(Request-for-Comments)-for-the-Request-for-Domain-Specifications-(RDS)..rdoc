@@ -694,8 +694,8 @@ https://user-images.githubusercontent.com/59933743/186428719-a9b5d3f3-597f-48f1-
 4.3 Example JSON-LD of data
 
  
-{"@graph": [
-    {
+
+{"@graph": [{
       "@id": "http://onlim.com/entity/genID_7cf3d101-f246-43bf-b13a-cf4e8465cb1f",
       "@type": "schema:PostalAddress",
       "odta:addressDistrict": "Project 32",
