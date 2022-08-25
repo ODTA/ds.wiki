@@ -113,7 +113,6 @@ Properties:
 Types:
 
     schema:Offer
-
     schema:CreativeWork
 
 1.1.2 Ontology extensions (odta):
@@ -121,17 +120,13 @@ Types:
 Properties:
 
     odta:accessibilityFeature
-
     odta:theme
-
     odta:kindOfLodgingBusiness
 
 Enumerations for schema:BedType:
 
     odta:DoubleBed
-
     odta:KingSizeBed
-
     odta:SingleBed
 
 1.2 Screenshot of data in BMS
@@ -251,17 +246,11 @@ Link to Github: https://github.com/ODTA/ds/issues/4
 Properties:
 
     schema:openingHoursSpecification
-
     schema:additionalProperty
-
     schema:measurementTechnique
-
     schema:value
-
     schema:unitCode
-
     schema:measurementArea
-
     schema:maximumAttendeeCapacity
 
  
@@ -275,51 +264,34 @@ Types:
 Properties:
 
     odta:occupancyMeasurement
-
     odta:condition
-
     odta:kindOfMeasurement
-
     odta:measurementInterpretation
-
     odta:precision
-
     odta:measurementProcess
-
     odta:measurementTime
-
     odta:measurementStartTime
-
     odta:measurementEndTime
-
     odta:measurementInterval
-
     odta:validity
 
  
-
 Enumerations for odta:OccupancyMeasurementEnumeration:
 
     ActualMeasurement
-
     ForecastMeasurement
 
  
-
 Enumerations for odta:MeasurementInterpretationEnum:
 
     Red
-
     Yellow
-
     Green
 
  
-
 Enumerations for odta:MeasurementProcessEnumeration:
 
     ContinuousMeasurement
-
     AreaMeasurement
 
  
@@ -327,7 +299,6 @@ Enumerations for odta:MeasurementProcessEnumeration:
 Enumerations for odta:MeasurementTechniqueEnumeration:
 
     HardwareBased
-
     SoftwareBased
 
  
@@ -441,9 +412,7 @@ Link to Github: https://github.com/ODTA/ds/issues/5
 Properties:
 
     schema:location
-
     schema:offers
-
     schema:advanceBookingRequirement
 
 Types:
@@ -456,65 +425,39 @@ Properties:
 Enumeration for DanceEvent:
 
     Ball
-
     CostumeBall
-
     DanceClub
-
     DancePerformance
-
     Disco
-
     MaskedBall
-
     OperaBall
-
     Party
 
  
-
 Enumeration for EducationEvent:
 
     Colloquium
-
     Excursion
-
     FurtherEducation
-
     LanguageCourse
-
     PaintingCourse
-
     Seminar
-
     Workshop
-
  
 
 Enumeration for Event instances:
 
     AnnualMeeting
-
     Conference
-
     Congress
-
     Convention
-
     ChurchService
-
     DoItTogetherEvent
-
     GeneralAssembly
-
     Meeting
-
     MeetingOfMembers
-
     Symposium
-
     TaskForce
-
     WorkingGroup
 
  
@@ -522,45 +465,27 @@ Enumeration for Event instances:
 Enumeration for Event instances:
 
     ConsumerFair
-
     ExhibitionClosing
-
     ExhibitionOpening
-
     Fair
-
     Midissage
-
     PermanentExhibition
-
     ShipExhibition
-
     TradeFair
 
  
-
 Enumeration for Festival instances:
 
     CarnivalParade
-
     CarnivalSession
-
     CityFestival
-
     FestivalOfLights
-
     Fireworks
-
     Funfair
-
     Kirmes
-
     HistoricalParade
-
     Illumination
-
     StreetFestival
-
     TraditionalCostumeParade
 
  
@@ -568,152 +493,87 @@ Enumeration for Festival instances:
 Enumeration for FoodEvent instances:
 
     CookingClass
-
     CookingCompetition
-
     FoodMarket
-
     LiteraryDinner
-
     MusicalDinner
-
     PubCrawl
-
     StreetFoodFestival
-
     Tasting
 
  
-
 Enumeration for SreeningEvent instances:
 
     CinemaEvent
 
  
-
 Enumeration for SportsEvent instances:
 
-Athletics
-
+    Athletics
     Basketball Basketball Basketball
-
     Bouldering
-
     Callisthenics
-
     Canoe
-
     Climbing
-
     Cycling
-
     CyclingTour
-
     Dancing
-
     ESports
-
     Fitness
-
     Football
-
     Golf
-
     Gymnastic
-
     Handball
-
     HangGliding
-
     Hockey
-
     HorseRiding
-
     IceHockey
-
     InLineSkating
-
     Kayak
-
     KiteSurfing
-
     MartialArts
-
     Motorsport
-
     Paragliding
-
     Parcours
-
     Pilates
-
     Regtta
-
     Running
-
     Sailing
-
     Skateboardingng
-
     Snowboarding
-
     SportCourse
-
     tandUpPaddling
-
     Standup
-
-    paddling
-
+    Paddling
     Swimming
-
     Tennis
-
     Volleyball
-
-    aterSports
-
+    WaterSports
     WinterSports
-
     Yoga
 
      
-
 Enumeration for TheaterEvent instances
 
     Ballet
-
     hildrenTheater
-
     Comedy Comedy
-
     DanceTheatre
-
     Drama
 
 
 Enumeration for SaleEvent instances
 
     AdventMarket
-
     ArtsAndCraftsFair
-
     AutumnMarket
-
     ChristmasMarket
-
     EasterMarket
-
     FarmersMarket
-
     FleaMarke
-
     HistoricalMarket
-
     MedievalMarket
-
     SpringMarket
-
     WeddingFair
 
 3.2 Screenshot of data in BMS
@@ -894,41 +754,23 @@ Link to Github: https://github.com/ODTA/ds/issues/7
 Properties:
 
     schema:additionalType
-
     schema:additionalProperty
-
     schema:amenityFeature
-
     schema:containedInPlace
-
     schema:containsPlace
-
     schema:makesOffer
-
     schema:paymentAccepted
-
     schema:contactPoint
-
     schema:contactType
-
     schema:petsAllowed
-
     schema:photo
-
     schema:slogan
-
     schema:specialOpeningHoursSpecification
-
     schema:subjectOf
-
     schema:typicalAgeRange
-
     schema:hasOfferCatalog
-
     schema:url
-
     schema:roleName
-
     schema:maximumAttendeeCapacity
 
  
@@ -937,82 +779,48 @@ Properties:
 Properties:
 
     odta:architect
-
     odta:architecturalStyle
-
     odta:hasRuins
-
     odta:kindOfPOI
-
     odta:accessModality
-
     odta:numberOfLevels
-
     odta:numberOfStairs
-
     odta:pathCondition
-
     odta:undergroundDripActivity
-
     odta:undergroundHumidity
-
     odta:undergroundTemperature
-
     odta:focusedHealthIssues
-
     odta:naturalRemedy
-
     odta:treatmentModality
-
     odta:finnishSauna
-
     odta:steamBath
-
     odta:bathtubsAndShowers
-
     schema:hasOfferCatalog
-
     odta:transportationMode
-
     odta:relatedPerson
-
     odta:theme
 
  
 Types:
 
     odta:CongressCenter
-
     odta:HealthResort
-
     odta:NatureAttraction
-
     odta:Sauna
-
     odta:EventVenue
 
  
-
 Enumeration for odta:TransportationModeEnumeration:
 
     ByBus
-
     OnFoot
-
     ByBicycle
-
     ByCar
-
     ByCarriage
-
     ByBoat
-
     ByShip
-
     ByCanoe
-
     BySegway
-
     ByEScooter
 
 5.2 Screenshots of data in BMS
@@ -1840,7 +1648,6 @@ Link to Github: https://github.com/ODTA/ds/issues/8
 Properties:
 
     schema:offers
-
     schema:advanceBookingRequirement
 
 Types:
@@ -1851,59 +1658,38 @@ Types:
 Properties:
 
     odta:accessibilityFeature
-
     odta:guideSpecification
-
     odta:guidanceSupport
-
     odta:inLanguage
-
     odta:theme
-
     odta:transportationMode
 
- 
 
 Enumeration for TouristTripGuidenceEnumeration:
 
     Guided
-
     NotGuided
-
     SelfGuided
 
  
-
 Enumeration for TouristTripGuidenceSupportEnumeration:
 
     TourGuide
-
     Audioguide
-
     Booklet
 
  
-
 Enumeration for TranportationModeEnumeration:
 
     ByBus dem Bus
-
     OnFoot
-
     ByBicycle
-
     ByCar
-
     ByCarriage
-
     ByBoat
-
     ByShip
-
     ByCanoe
-
     BySegway
-
     ByEScooter
 
 6.2 Screenshot of data in BMS
@@ -2004,37 +1790,21 @@ Link to Github: https://github.com/ODTA/ds/issues/9
 Properties:
 
     schema:additionalProperty
-
     schema:address
-
     schema:alternateName
-
     schema:containsPlace
-
     schema:description
-
     schema:event
-
     schema:geo
-
     schema:hasMap
-
     schema:identifier
-
     schema:image
-
     schema:mainEntityOfPage
-
     schema:name
-
     schema:sameAs
-
     schema:sdLicense
-
     schema:slogan
-
     schema:tourBookingPage
-
     schema:url
 
 Types:
@@ -2115,55 +1885,30 @@ Link to Github: https://github.com/ODTA/ds/issues/10
 Properties:
 
     schema:acceptsReservations
-
     schema:address
-
     schema:aggregateRating
-
     schema:contactPoint
-
     schema:currenciesAccepted
-
     schema:description
-
     schema:email
-
     schema:faxNumber
-
     schema:founder
-
     schema:foundingDate
-
     schema:geo
-
     schema:hasMap
-
     schema:hasMenu
-
     schema:identifier
-
     schema:image
-
     schema:name
-
     schema:openingHoursSpecification
-
     schema:priceRange
-
     schema:review
-
     schema:sameAs
-
     schema:sdLicense
-
     schema:servesCuisine
-
     schema:smokingAllowed
-
     schema:starRating
-
     schema:telephone
-
     schema:url
 
 Types:
@@ -2334,65 +2079,35 @@ Link to Github: https://github.com/ODTA/ds/issues/11
 Properties:
 
     schema:address
-
     schema:aggregateRating
-
     schema:availableLanguage
-
     schema:checkinTime
-
     schema:checkoutTime
-
     schema:contactPoint
-
     schema:containsPlace
-
     schema:currenciesAccepted
-
     schema:department
-
     schema:description
-
     schema:email
-
     schema:faxNumber
-
     schema:founder
-
     schema:foundingDate
-
     schema:geo
-
     schema:hasMap
-
     schema:identifier
-
     schema:image
-
     schema:makesOffer
-
     schema:name
-
     schema:openingHoursSpecification
-
     schema:paymentAccepted
-
     schema:petsAllowed
-
     schema:photo
-
     schema:priceRange
-
     schema:review
-
     schema:sameAs
-
     schema:sdLicense
-
     schema:starRating
-
     schema:telephone
-
     schema:url
 
 Types:
@@ -2551,35 +2266,20 @@ Link to Github: https://github.com/ODTA/ds/issues/12
 Properties:
 
     schema:availability
-
     schema:availabilityEnds
-
     schema:availabilityStarts
-
     schema:availableAtOrFrom
-
     schema:description
-
     schema:identifier
-
     schema:image
-
     schema:itemOffered
-
     schema:mainEntityOfPage
-
     schema:name
-
     schema:priceSpecification
-
     schema:sameAs
-
     schema:sdLicense
-
     schema:url
-
     schema:validFrom
-
     schema:validThrough
 
 Types:
@@ -2673,43 +2373,24 @@ Link to Github: https://github.com/ODTA/ds/issues/13
 Properties:
 
     schema:additionalProperty
-
     schema:additionalType
-
     schema:address
-
     schema:description
-
     schema:event
-
     schema:faxNumber
-
     schema:geo
-
     schema:hasMap
-
     schema:identifier
-
     schema:image
-
     schema:isAccessibleForFree
-
     schema:maximumAttendeeCapacity
-
     schema:name
-
     schema:openingHoursSpecification
-
     schema:publicAccess
-
     schema:sameAs
-
     schema:sdLicense
-
     schema:smokingAllowed
-
     schema:telephone
-
     schema:url
 
 Types:
@@ -2846,33 +2527,19 @@ Link to Github: https://github.com/ODTA/ds/issues/3
 Properties:
 
     schema:additionalProperty
-
     schema:address
-
     schema:aggregateRating
-
     schema:containedInPlace
-
     schema:containsPlace
-
     schema:description
-
     schema:geo
-
     schema:hasMap
-
     schema:identifier
-
     schema:image
-
     schema:name
-
     schema:potentialAction
-
     schema:sameAs
-
     schema:sdLicense
-
     schema:url
 
 Types:
@@ -2883,13 +2550,9 @@ Types:
 Properties:
 
     odta:Trail
-
     odta:endLocation
-
     odta:startLocation
-
     odta:typeOfTrail
-
     odta:wayPoint
 
 Enumeration for:
@@ -2958,61 +2621,33 @@ Link to Github: https://github.com/ODTA/ds/issues/3
 Properties:
 
     schema:additionalType
-
     schema:audience
-
     schema:contributor
-
     schema:description
-
     schema:doorTime
-
     schema:duration
-
     schema:endDate
-
     schema:eventAttendanceMode
-
     schema:eventSchedule
-
     schema:eventStatus
-
     schema:identifier
-
     schema:image
-
     schema:inLanguage
-
     schema:isAccessibleForFree
-
     schema:location
-
     schema:name
-
     schema:offers
-
     schema:organizer
-
     schema:performer
-
     schema:potentialAction
-
     schema:previousStartDate
-
     schema:review
-
     schema:sameAs
-
     schema:sponsor
-
     schema:startDate
-
     schema:subEvent
-
     schema:superEvent
-
     schema:typicalAgeRange
-
     schema:url
 
 13.1.2 Ontology extensions (schema):
