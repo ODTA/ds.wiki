@@ -1,5 +1,3 @@
-(({vcvvxcvxc}))
-
 This is additional information for 13 issues related to RC (Request for Comments) for the Request for Domain Specifications (RDS) on certain types (13 of them) containing the screenshot of data in Onlim editor and JSON format.
 
 * 1 [RC] Accommodation/LodgingBusiness 
@@ -141,7 +139,7 @@ https://user-images.githubusercontent.com/59933743/186424893-93313772-1ba0-411b-
 1.3 Example JSON-LD of data
 
  
-(({{
+{
     "@graph": [
         {
             "@id": "http://onlim.com/entity/genID_e922f5d0-99df-4579-8a65-a1502d9bf63a",
@@ -234,7 +232,7 @@ https://user-images.githubusercontent.com/59933743/186424893-93313772-1ba0-411b-
         "sh": "http://www.w3.org/ns/shacl#",
         "xsd": "http://www.w3.org/2001/XMLSchema#"
     }
-}}))
+}
  
 2 [RC] Besuchermanagement #4
 
@@ -313,7 +311,9 @@ https://user-images.githubusercontent.com/59933743/186428298-dc2f6fd4-38a8-429b-
 
  
 2.3 Example JSON-LD of data
-{"@graph": [
+
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_9bd80a4c-1715-4db9-b043-067fe18225fe",
             "@type": "schema:Place",
@@ -401,7 +401,8 @@ https://user-images.githubusercontent.com/59933743/186428298-dc2f6fd4-38a8-429b-
         "time": "http://www.w3.org/2006/time#",
         "vann": "http://purl.org/vocab/vann/",
         "void": "http://rdfs.org/ns/void#"
-    }}
+    }
+}
 
  
 3 [RC] Events #5
@@ -585,7 +586,9 @@ https://user-images.githubusercontent.com/59933743/186428537-d4c2712d-be4b-4729-
 
 
 3.3 Example JSON-LD of data
-{"@graph": [
+
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_76ef3e53-1328-4fcd-bb4e-d64ae900a8a8",
             "@type": "schema:Event",
@@ -662,7 +665,8 @@ https://user-images.githubusercontent.com/59933743/186428537-d4c2712d-be4b-4729-
         "time": "http://www.w3.org/2006/time#",
         "vann": "http://purl.org/vocab/vann/",
         "void": "http://rdfs.org/ns/void#"
-    }}
+    }
+}
 
  
 4 [RC] PostalAddress #6
@@ -696,9 +700,8 @@ https://user-images.githubusercontent.com/59933743/186428719-a9b5d3f3-597f-48f1-
  
 4.3 Example JSON-LD of data
 
- 
-
-{"@graph": [{
+{
+"@graph": [{
       "@id": "http://onlim.com/entity/genID_7cf3d101-f246-43bf-b13a-cf4e8465cb1f",
       "@type": "schema:PostalAddress",
       "odta:addressDistrict": "Project 32",
@@ -748,7 +751,8 @@ https://user-images.githubusercontent.com/59933743/186428719-a9b5d3f3-597f-48f1-
     "time": "http://www.w3.org/2006/time#",
     "vann": "http://purl.org/vocab/vann/",
     "void": "http://rdfs.org/ns/void#"
-  }}
+  }
+}
 
 
 5 [RC] TouristAttraction #7
@@ -902,7 +906,9 @@ https://user-images.githubusercontent.com/59933743/186429507-89bebd01-fe52-4186-
 
  
 LandmarksOrHistoricalBuilding
-{"@graph": [
+
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_123a1938-9209-43e7-9297-009713c9445a",
             "@type": "schema:LandmarksOrHistoricalBuildings",
@@ -968,11 +974,13 @@ LandmarksOrHistoricalBuilding
         "time": "http://www.w3.org/2006/time#",
         "vann": "http://purl.org/vocab/vann/",
         "void": "http://rdfs.org/ns/void#"
-    }}
+    }
+}
 
  
 CaveOrMine
-{"@graph": [
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_ce37c8dc-81d7-4777-9649-028fbe1c1ee3",
             "@type": "odta:CaveOrMine",
@@ -1041,11 +1049,13 @@ CaveOrMine
         "time": "http://www.w3.org/2006/time#",
         "vann": "http://purl.org/vocab/vann/",
         "void": "http://rdfs.org/ns/void#"
-    }}
+    }
+}
 
  
 CongressCenter
-{"@graph": [
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_a816f1e4-839c-45e5-8c8b-118b667bb091",
             "@type": "odta:CongressCenter",
@@ -1098,11 +1108,12 @@ CongressCenter
         "time": "http://www.w3.org/2006/time#",
         "vann": "http://purl.org/vocab/vann/",
         "void": "http://rdfs.org/ns/void#"
-    }}
-
+    }
+}
  
 HealthResort
-{"@graph": [
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_7999feb1-8df9-46e0-beba-5817367709d9",
             "@type": "odta:HealthResort",
@@ -1158,11 +1169,13 @@ HealthResort
         "time": "http://www.w3.org/2006/time#",
         "vann": "http://purl.org/vocab/vann/",
         "void": "http://rdfs.org/ns/void#"
-    }}
+    }
+}
 
  
 NatureAttraction
-{"@graph": [
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_049451d6-4676-4733-b12a-2e3499a57ec6",
             "@type": "odta:NatureAttraction",
@@ -1215,11 +1228,12 @@ NatureAttraction
         "time": "http://www.w3.org/2006/time#",
         "vann": "http://purl.org/vocab/vann/",
         "void": "http://rdfs.org/ns/void#"
-    }}
-
+    }
+}
  
 Sauna
-{"@graph": [
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_113ff202-fd48-4a8d-93c3-aafc99756b8f",
             "@type": "odta:Sauna",
@@ -1280,11 +1294,13 @@ Sauna
         "time": "http://www.w3.org/2006/time#",
         "vann": "http://purl.org/vocab/vann/",
         "void": "http://rdfs.org/ns/void#"
-    }}
+    }
+}
 
  
 TechnicalTouristAttraction
-{"@graph": [
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_84279c7d-cc70-4a20-b86f-5bdbe62dc68c",
             "@type": "odta:TechnicalTouristAttraction",
@@ -1338,12 +1354,13 @@ TechnicalTouristAttraction
         "time": "http://www.w3.org/2006/time#",
         "vann": "http://purl.org/vocab/vann/",
         "void": "http://rdfs.org/ns/void#"
-    }}
+    }
+}
 
  
-
 PublicSwimmingPool
-{"@graph": [
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_4cecaca3-0678-4180-8b81-64dcea8c92f5",
             "@type": "schema:PublicSwimmingPool",
@@ -1402,11 +1419,13 @@ PublicSwimmingPool
         "time": "http://www.w3.org/2006/time#",
         "vann": "http://purl.org/vocab/vann/",
         "void": "http://rdfs.org/ns/void#"
-    }}
+    }
+}
  
 
 EventVenue
-{"@graph": [
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_f9f5d09d-7674-4157-9fcf-5de52c8a1b1b",
             "@type": "schema:EventVenue",
@@ -1465,13 +1484,15 @@ EventVenue
         "time": "http://www.w3.org/2006/time#",
         "vann": "http://purl.org/vocab/vann/",
         "void": "http://rdfs.org/ns/void#"
-    }}
+    }
+}
 
 
 TouristAttraction
 
  
-{"@graph": [
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_fd764d1b-d226-445e-8c89-df8435d345eb",
             "@type": "schema:TouristAttraction",
@@ -1553,13 +1574,15 @@ TouristAttraction
         "time": "http://www.w3.org/2006/time#",
         "vann": "http://purl.org/vocab/vann/",
         "void": "http://rdfs.org/ns/void#"
-    }}
+    }
+}
 
 
 TouristAttraction as MTE Place & LocalBusiness
 
  
-{"@graph": [
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_4c603e98-c51c-46cf-bd66-992245f76672",
             "@type": [
@@ -1641,7 +1664,8 @@ TouristAttraction as MTE Place & LocalBusiness
         "time": "http://www.w3.org/2006/time#",
         "vann": "http://purl.org/vocab/vann/",
         "void": "http://rdfs.org/ns/void#"
-    }}
+    }
+}
 
  
 6 [RC] TouristTrip #8
@@ -1707,7 +1731,8 @@ https://user-images.githubusercontent.com/59933743/186429874-5722e08e-20e9-4d86-
 6.3 Example JSON-LD of data
 
  
-{"@graph": [
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_6f5db5ae-d663-46ff-9eca-766893d98712",
             "@type": [
@@ -1783,7 +1808,8 @@ https://user-images.githubusercontent.com/59933743/186429874-5722e08e-20e9-4d86-
         "time": "http://www.w3.org/2006/time#",
         "vann": "http://purl.org/vocab/vann/",
         "void": "http://rdfs.org/ns/void#"
-    }}
+    }
+}
 
  
 7 [RC] City #9
@@ -1830,7 +1856,8 @@ https://user-images.githubusercontent.com/59933743/186430090-c486bf73-fe21-43fb-
 7.3 Example JSON-LD of data
 
  
-{"@graph": [
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_5b655dc7-d439-41c2-90b4-3c022656f365",
             "@type": "schema:City",
@@ -1878,7 +1905,8 @@ https://user-images.githubusercontent.com/59933743/186430090-c486bf73-fe21-43fb-
         "schema": "https://schema.org/",
         "sh": "http://www.w3.org/ns/shacl#",
         "xsd": "http://www.w3.org/2001/XMLSchema#"
-    }}
+    }
+}
 
  
 8 [RC] FoodEstablishment #10
@@ -1932,7 +1960,9 @@ Enumeration for:
 https://user-images.githubusercontent.com/59933743/186430285-e27c60d1-2ee1-4330-8065-f96ef07a6b47.png
  
 8.3 Example JSON-LD of data
-{ "@graph": [
+
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_a269bcb5-17d9-4bd8-b953-9c593fc3caa4",
             "@type": "schema:FoodEstablishment",
@@ -2071,7 +2101,8 @@ https://user-images.githubusercontent.com/59933743/186430285-e27c60d1-2ee1-4330-
         "schema": "https://schema.org/",
         "sh": "http://www.w3.org/ns/shacl#",
         "xsd": "http://www.w3.org/2001/XMLSchema#"
-    }}
+    }
+}
 
  
  
@@ -2131,7 +2162,9 @@ Enumeration for:
 https://user-images.githubusercontent.com/59933743/186430425-9bb831ec-07fa-406d-969e-a47569a74a72.png
 
 9.3 Example JSON-LD of data
-{"@graph": [
+
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_2edb9189-9adf-481c-8823-3f3575e4fbea",
             "@type": "schema:LodgingBusiness",
@@ -2259,7 +2292,8 @@ https://user-images.githubusercontent.com/59933743/186430425-9bb831ec-07fa-406d-
         "schema": "https://schema.org/",
         "sh": "http://www.w3.org/ns/shacl#",
         "xsd": "http://www.w3.org/2001/XMLSchema#"
-    }}
+    }
+}
 
  
 10 [RC] Offer #12
@@ -2303,7 +2337,9 @@ Enumeration for:
 https://user-images.githubusercontent.com/59933743/186430565-f8b9074a-fccd-46ba-9235-534264d121da.png
 
 10.3 Example JSON-LD of data
-{"@graph": [
+
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_db379deb-2771-41b5-a5ae-ddde492beffb",
             "@type": "schema:Offer",
@@ -2366,7 +2402,8 @@ https://user-images.githubusercontent.com/59933743/186430565-f8b9074a-fccd-46ba-
         "schema": "https://schema.org/",
         "sh": "http://www.w3.org/ns/shacl#",
         "xsd": "http://www.w3.org/2001/XMLSchema#"
-    }}
+    }
+}
 
  
 11 [RC] POI #13
@@ -2415,8 +2452,8 @@ https://user-images.githubusercontent.com/59933743/186430683-24eb5268-13a7-4256-
  
 11.3 Example JSON-LD of data
 
- 
-{"@graph": [
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_2834c7bb-af8b-472d-8e92-ee5126a65158",
             "@type": "odta:PointOfInterest",
@@ -2517,9 +2554,8 @@ https://user-images.githubusercontent.com/59933743/186430683-24eb5268-13a7-4256-
         "sh": "http://www.w3.org/ns/shacl#",
         "xsd": "http://www.w3.org/2001/XMLSchema#",
         "odta": "https://odta.io/voc/"
-    }}
-
- 
+    }
+}
 
  
 12 [RC] Trail #14
@@ -2569,7 +2605,9 @@ Enumeration for:
 https://user-images.githubusercontent.com/59933743/186430807-fd14767e-7552-4b63-9b98-2a12f8d19ae3.png
 
 12.3 Example JSON-LD of data
-{"@graph": [
+
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_f02a13bc-c3d8-4b45-92be-c51d6b2a8eed",
             "@type": "odta:Trail",
@@ -2614,7 +2652,8 @@ https://user-images.githubusercontent.com/59933743/186430807-fd14767e-7552-4b63-
         "sh": "http://www.w3.org/ns/shacl#",
         "xsd": "http://www.w3.org/2001/XMLSchema#",
         "odta": "https://odta.io/voc/"
-    }}
+    }
+}
 
 13 [RC] Event #15
 
@@ -2670,7 +2709,8 @@ https://user-images.githubusercontent.com/59933743/186430967-03a07167-b68f-43c3-
 13.3 Example JSON-LD of data
 
  
-{"@graph": [
+{
+"@graph": [
         {
             "@id": "http://onlim.com/entity/genID_42a9698b-73ee-4f0c-838c-8600d98b1df5",
             "@type": "schema:Event",
@@ -2727,4 +2767,5 @@ https://user-images.githubusercontent.com/59933743/186430967-03a07167-b68f-43c3-
         "schema": "https://schema.org/",
         "sh": "http://www.w3.org/ns/shacl#",
         "xsd": "http://www.w3.org/2001/XMLSchema#"
-    }}
+    }
+}
