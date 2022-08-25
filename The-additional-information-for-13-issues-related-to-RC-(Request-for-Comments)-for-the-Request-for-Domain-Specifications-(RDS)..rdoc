@@ -242,7 +242,7 @@ https://user-images.githubusercontent.com/59933743/186424893-93313772-1ba0-411b-
 
  
 
-Link to Github: https://github.com/ODTA/ds/issues/3
+Link to Github: https://github.com/ODTA/ds/issues/4
 
  
 2.1 Fact sheet:
@@ -432,7 +432,7 @@ https://user-images.githubusercontent.com/59933743/186428298-dc2f6fd4-38a8-429b-
  
 3 [RC] Events #5
 
-Link to Github: https://github.com/ODTA/ds/issues/3
+Link to Github: https://github.com/ODTA/ds/issues/5
 
  
 3.1 Fact sheet:
@@ -804,7 +804,7 @@ https://user-images.githubusercontent.com/59933743/186428537-d4c2712d-be4b-4729-
  
 4 [RC] PostalAddress #6
 
-Link to Github: https://github.com/ODTA/ds/issues/3
+Link to Github: https://github.com/ODTA/ds/issues/6
 
  
 4.1 Fact sheet:
@@ -886,7 +886,7 @@ https://user-images.githubusercontent.com/59933743/186428719-a9b5d3f3-597f-48f1-
 
 5 [RC] TouristAttraction #7
 
-Link to Github: https://github.com/ODTA/ds/issues/3
+Link to Github: https://github.com/ODTA/ds/issues/7
 
  
 5.1 Fact sheet:
@@ -1831,7 +1831,7 @@ TouristAttraction as MTE Place & LocalBusiness
  
 6 [RC] TouristTrip #8
 
-Link to Github: https://github.com/ODTA/ds/issues/3
+Link to Github: https://github.com/ODTA/ds/issues/8
 
  
 6.1 Fact sheet:
@@ -1995,7 +1995,7 @@ https://user-images.githubusercontent.com/59933743/186429874-5722e08e-20e9-4d86-
  
 7 [RC] City #9
 
-Link to Github: https://github.com/ODTA/ds/issues/3
+Link to Github: https://github.com/ODTA/ds/issues/9
 
 7.1 Fact sheet:
 
@@ -2106,7 +2106,7 @@ https://user-images.githubusercontent.com/59933743/186430090-c486bf73-fe21-43fb-
  
 8 [RC] FoodEstablishment #10
 
-Link to Github: https://github.com/ODTA/ds/issues/3
+Link to Github: https://github.com/ODTA/ds/issues/10
 
 8.1 Fact sheet:
 
@@ -2325,7 +2325,7 @@ https://user-images.githubusercontent.com/59933743/186430285-e27c60d1-2ee1-4330-
  
 9 [RC] LodgingBusiness #11
 
-Link to Github: https://github.com/ODTA/ds/issues/3
+Link to Github: https://github.com/ODTA/ds/issues/11
 
 9.1 Fact sheet:
 
@@ -2542,7 +2542,7 @@ https://user-images.githubusercontent.com/59933743/186430425-9bb831ec-07fa-406d-
  
 10 [RC] Offer #12
 
-Link to Github: https://github.com/ODTA/ds/issues/3
+Link to Github: https://github.com/ODTA/ds/issues/12
 
 10.1 Fact sheet:
 
@@ -2664,7 +2664,7 @@ https://user-images.githubusercontent.com/59933743/186430565-f8b9074a-fccd-46ba-
  
 11 [RC] POI #13
 
-Link to Github: https://github.com/ODTA/ds/issues/3
+Link to Github: https://github.com/ODTA/ds/issues/13
  
 11.1 Fact sheet:
 
