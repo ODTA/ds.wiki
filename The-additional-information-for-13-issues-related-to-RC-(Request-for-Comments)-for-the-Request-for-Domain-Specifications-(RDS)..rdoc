@@ -672,12 +672,16 @@ Link to Github: https://github.com/ODTA/ds/issues/6
 
 Properties: 
 
-    odta:addressDistrict
 
 Types:
+      
+     schema:PostalAddress
+
 4.1.2 Ontology extensions (odta):
 
 Properties:
+      
+     odta:addressDistrict
 
 Enumeration for:
 4.2 Screenshot of data in BMS
