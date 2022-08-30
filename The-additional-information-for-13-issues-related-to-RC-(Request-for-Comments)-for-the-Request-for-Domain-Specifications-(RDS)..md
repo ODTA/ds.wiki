@@ -1,5 +1,9 @@
 This is additional information for 13 issues related to RC (Request for Comments) for the Request for Domain Specifications (RDS) on certain types (13 of them) containing the screenshot of data in Onlim editor and JSON format.
 
+# Introduction
+
+Each DS section has the original name from Issues containing the name and the number of issues with `#` sign. Each DS section starts with Github link of the given issue followed by a list of properties, classes, and enumerations that serves as a quick overview of given DS components (detailed explanation can be recalled in Github link).
+
 ## 1 [RC] Accommodation/LodgingBusiness #3 
    * 1.1 Fact sheet
    * 1.1.1 Native schema.org
@@ -342,8 +346,8 @@ Enumerations for odta:MeasurementTechniqueEnumeration:
             "schema:additionalProperty": {
                 "@id": "http://onlim.com/entity/genID_c350abd9-6216-44f7-b517-c70c1a491d78",
                 "@type": "schema:PropertyValue",
-                "schema:name": "additionalProperty",
-                "schema:value": "someValue"
+                "schema:name": "Wetter",
+                "schema:value": "Sunny"
             },
             "schema:maximumAttendeeCapacity": {
                 "@type": "xsd:double",
@@ -610,7 +614,7 @@ Enumeration for SaleEvent instances
                 "schema:advanceBookingRequirement": {
                     "@id": "http://onlim.com/entity/genID_a1752f58-3ea8-4457-9ed9-4ec0e3bc975f",
                     "@type": "schema:QuantitativeValue",
-                    "schema:name": "Some value"
+                    "schema:name": "Advance Booking Requiremen"
                 }
             },
             "ds:compliesWith": {
@@ -895,8 +899,8 @@ LandmarksOrHistoricalBuilding
             "schema:additionalProperty": {
                 "@id": "http://onlim.com/entity/genID_5265e5ca-dd82-4146-8a1f-07632fd14264",
                 "@type": "schema:PropertyValue",
-                "schema:name": "Some name",
-                "schema:value": "23"
+                "schema:name": "Year of restauration",
+                "schema:value": "1993"
             },
             "ds:compliesWith": {
                 "@id": "https://semantify.it/ds/guaBlSkyH"
@@ -1413,7 +1417,7 @@ EventVenue
             "schema:additionalProperty": {
                 "@id": "http://onlim.com/entity/genID_334b9ef8-b41d-41a8-8fc4-203a7b4e3993",
                 "@type": "schema:PropertyValue",
-                "schema:name": "Some property",
+                "schema:name": "Forcasted temperature",
                 "schema:value": "33"
             },
             "ds:compliesWith": {
@@ -1481,8 +1485,8 @@ TouristAttraction
             "schema:amenityFeature": {
                 "@id": "http://onlim.com/entity/genID_8970a7ff-811a-41a4-a332-0d375a78fb46",
                 "@type": "schema:LocationFeatureSpecification",
-                "schema:name": "Some name",
-                "schema:value": "Some value"
+                "schema:name": "City",
+                "schema:value": "Vienna"
             },
             "schema:containsPlace": {
                 "@id": "http://onlim.com/entity/genID_3ed6fc5f-73ec-4d86-9853-86bf4d671336",
@@ -1568,8 +1572,8 @@ TouristAttraction as MTE Place & LocalBusiness
             "schema:amenityFeature": {
                 "@id": "http://onlim.com/entity/genID_47840b8c-3e9c-49d7-88a5-ec3ca142cb4d",
                 "@type": "schema:LocationFeatureSpecification",
-                "schema:name": "Again some name",
-                "schema:value": "23"
+                "schema:name": "City",
+                "schema:value": "Vienna"
             },
             "schema:containsPlace": {
                 "@id": "http://onlim.com/entity/genID_1c423a5b-2291-448c-8d91-4325f9746069",
@@ -1688,7 +1692,7 @@ Enumeration for TouristTripGuidenceSupportEnumeration:
  
 Enumeration for TranportationModeEnumeration:
 
-    ByBus dem Bus
+    ByBus
     OnFoot
     ByBicycle
     ByCar
@@ -2351,7 +2355,7 @@ Enumeration for:
                 "schema:serviceOutput": {
                     "@id": "http://onlim.com/entity/genID_3f2f7964-4dcc-4356-9c85-27c6344b44ab",
                     "@type": "schema:Thing",
-                    "schema:name": "Some name"
+                    "schema:name": "Brotprodukte"
                 },
                 "schema:serviceType": "Bäckerei",
                 "schema:url": {
