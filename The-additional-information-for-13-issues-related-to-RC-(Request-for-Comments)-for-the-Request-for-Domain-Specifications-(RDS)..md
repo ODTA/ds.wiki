@@ -131,10 +131,7 @@ Enumerations for schema:BedType:
 
 ### 1.2 Screenshot of data in BMS
 
- 
-https://user-images.githubusercontent.com/59933743/186424893-93313772-1ba0-411b-a305-adfad6d9145b.png
-
-
+![Image](https://user-images.githubusercontent.com/59933743/186424893-93313772-1ba0-411b-a305-adfad6d9145b.png)
  
 ### 1.3 Example JSON-LD of data
 
@@ -305,10 +302,7 @@ Enumerations for odta:MeasurementTechniqueEnumeration:
  
 ### 2.2 Screenshot of data in BMS
 
- 
-https://user-images.githubusercontent.com/59933743/186428298-dc2f6fd4-38a8-429b-8bd2-7751bf3ba1e6.png
-
-
+![Image](https://user-images.githubusercontent.com/59933743/186428298-dc2f6fd4-38a8-429b-8bd2-7751bf3ba1e6.png)
  
 ### 2.3 Example JSON-LD of data
 ```json 
@@ -583,8 +577,7 @@ Enumeration for SaleEvent instances
 
 ### 3.2 Screenshot of data in BMS
 
-https://user-images.githubusercontent.com/59933743/186428537-d4c2712d-be4b-4729-9524-eb0c6281360f.png
-
+![Image](https://user-images.githubusercontent.com/59933743/186428537-d4c2712d-be4b-4729-9524-eb0c6281360f.png)
 
 ### 3.3 Example JSON-LD of data
 ```json 
@@ -695,7 +688,7 @@ Enumeration:
 
 ### 4.2 Screenshot of data in BMS
 
-https://user-images.githubusercontent.com/59933743/186428719-a9b5d3f3-597f-48f1-8690-023158be473c.png
+![Image](https://user-images.githubusercontent.com/59933743/186428719-a9b5d3f3-597f-48f1-8690-023158be473c.png)
 
 ### 4.3 Example JSON-LD of data
 ```json 
@@ -837,69 +830,47 @@ Enumeration for odta:TransportationModeEnumeration:
 
 LandmarksOrHistoricalBuilding
 
- 
-https://user-images.githubusercontent.com/59933743/186428966-cff299cb-25cd-480e-b40b-d4ee278c1aae.png
-
+![Image](https://user-images.githubusercontent.com/59933743/186428966-cff299cb-25cd-480e-b40b-d4ee278c1aae.png)
 
 CaveOrMine
 
- 
-https://user-images.githubusercontent.com/59933743/186429037-c695c8d5-f710-49fe-aa42-15389bcf5667.png
-
+![Image](https://user-images.githubusercontent.com/59933743/186429037-c695c8d5-f710-49fe-aa42-15389bcf5667.png)
 
 CongressCenter
 
- 
-https://user-images.githubusercontent.com/59933743/186429101-ddf83286-68af-4cc8-bea0-185e48ed92ec.png
-
+![Image](https://user-images.githubusercontent.com/59933743/186429101-ddf83286-68af-4cc8-bea0-185e48ed92ec.png)
 
 HealthResort
 
- 
-https://user-images.githubusercontent.com/59933743/186429136-e431a503-6d66-4a1f-ac78-9b2836e457a6.png
-
+![Image](https://user-images.githubusercontent.com/59933743/186429136-e431a503-6d66-4a1f-ac78-9b2836e457a6.png)
 
 NatureAttraction
 
- 
-https://user-images.githubusercontent.com/59933743/186429182-710ed735-2960-46cc-a7ab-2af32a39e110.png
-
+![Image](https://user-images.githubusercontent.com/59933743/186429182-710ed735-2960-46cc-a7ab-2af32a39e110.png)
 
 Sauna
 
- 
-https://user-images.githubusercontent.com/59933743/186429230-557fa923-791e-433f-ae27-f403f191e395.png
-
+![Image](https://user-images.githubusercontent.com/59933743/186429230-557fa923-791e-433f-ae27-f403f191e395.png)
 
 TechnicalTouristAttraction
 
- 
-https://user-images.githubusercontent.com/59933743/186429301-ced9bf09-846f-4d35-ad01-3a44bb5500a5.png
-
+![Image](https://user-images.githubusercontent.com/59933743/186429301-ced9bf09-846f-4d35-ad01-3a44bb5500a5.png)
 
 PublicSwimmingPool
 
- 
-https://user-images.githubusercontent.com/59933743/186429338-eb37b63a-0a57-4570-919a-13a7f552efd7.png
-
+![Image](https://user-images.githubusercontent.com/59933743/186429338-eb37b63a-0a57-4570-919a-13a7f552efd7.png)
 
 EventVenue
 
- 
-https://user-images.githubusercontent.com/59933743/186429386-511657c9-4204-47d9-97ee-4e0aa36a97ee.png
-
+![Image](https://user-images.githubusercontent.com/59933743/186429386-511657c9-4204-47d9-97ee-4e0aa36a97ee.png)
 
 TouristAttraction
 
- 
-https://user-images.githubusercontent.com/59933743/186429438-8995f69e-b13f-423c-abce-29e389701bd0.png
-
+![Image](https://user-images.githubusercontent.com/59933743/186429438-8995f69e-b13f-423c-abce-29e389701bd0.png)
 
 TouristAttraction as MTE Place & LocalBusiness
 
- 
-https://user-images.githubusercontent.com/59933743/186429507-89bebd01-fe52-4186-a191-b75b788f63cf.png
-
+![Image](https://user-images.githubusercontent.com/59933743/186429507-89bebd01-fe52-4186-a191-b75b788f63cf.png)
 
 ### 5.3 Example JSON-LD of data
 
@@ -1857,7 +1828,7 @@ Enumeration for:
 
 ### 7.2 Screenshot of data in BMS
 
-https://user-images.githubusercontent.com/59933743/186430090-c486bf73-fe21-43fb-8981-86ae61cc7801.png
+![Image](https://user-images.githubusercontent.com/59933743/186430090-c486bf73-fe21-43fb-8981-86ae61cc7801.png)
  
 ### 7.3 Example JSON-LD of data
 ```json 
@@ -1964,7 +1935,7 @@ Enumeration for:
 
 ### 8.2 Screenshot of data in BMS
 
-https://user-images.githubusercontent.com/59933743/186430285-e27c60d1-2ee1-4330-8065-f96ef07a6b47.png
+![Image](https://user-images.githubusercontent.com/59933743/186430285-e27c60d1-2ee1-4330-8065-f96ef07a6b47.png)
  
 ### 8.3 Example JSON-LD of data
 ```json 
@@ -2166,7 +2137,7 @@ Enumeration for:
 
 ### 9.2 Screenshot of data in BMS
 
-https://user-images.githubusercontent.com/59933743/186430425-9bb831ec-07fa-406d-969e-a47569a74a72.png
+![Image](https://user-images.githubusercontent.com/59933743/186430425-9bb831ec-07fa-406d-969e-a47569a74a72.png)
 
 ### 9.3 Example JSON-LD of data
 ```json 
@@ -2342,7 +2313,7 @@ Enumeration for:
 
 ### 10.2 Screenshot of data in BMS 
 
-https://user-images.githubusercontent.com/59933743/186430565-f8b9074a-fccd-46ba-9235-534264d121da.png
+![Image](https://user-images.githubusercontent.com/59933743/186430565-f8b9074a-fccd-46ba-9235-534264d121da.png)
 
 ### 10.3 Example JSON-LD of data
 ```json 
@@ -2457,7 +2428,7 @@ Enumeration for:
 
 ### 11.2 Screenshot of data in BMS
 
-https://user-images.githubusercontent.com/59933743/186430683-24eb5268-13a7-4256-b71e-ff61a43b55d0.png
+![Image](https://user-images.githubusercontent.com/59933743/186430683-24eb5268-13a7-4256-b71e-ff61a43b55d0.png)
  
 ### 11.3 Example JSON-LD of data
 ```json 
@@ -2610,7 +2581,7 @@ Enumeration for:
 
 ### 12.2 Screenshot of data in BMS
  
-https://user-images.githubusercontent.com/59933743/186430807-fd14767e-7552-4b63-9b98-2a12f8d19ae3.png
+![Image](https://user-images.githubusercontent.com/59933743/186430807-fd14767e-7552-4b63-9b98-2a12f8d19ae3.png)
 
 ### 12.3 Example JSON-LD of data
 ```json 
@@ -2711,7 +2682,7 @@ Properties:
 
 ### 13.2 Screenshot of data in BMS
 
-https://user-images.githubusercontent.com/59933743/186430967-03a07167-b68f-43c3-aa3e-9b6e4eee4b5e.png
+![Image](https://user-images.githubusercontent.com/59933743/186430967-03a07167-b68f-43c3-aa3e-9b6e4eee4b5e.png)
 
 ### 13.3 Example JSON-LD of data
 ```json 
