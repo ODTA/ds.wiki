@@ -79,15 +79,15 @@ This is additional information for 13 issues related to RC (Request for Comments
    * 13.2 Screenshot of data in BMS
    * 13.3 Example JSON-LD of data
 
-1 [RC] Accommodation/LodgingBusiness #3
+# 1 [RC] Accommodation/LodgingBusiness #3
 
  
 
 Link to Github: https://github.com/ODTA/ds/issues/3
 
  
-1.1 Fact sheet:
-1.1.1 Native Schema.org 
+###1.1 Fact sheet:
+###1.1.1 Native Schema.org 
 
 Properties:
 
@@ -108,14 +108,13 @@ Properties:
     schema:bed
     schema:amenityFeature
 
- 
-
 Types:
 
     schema:Offer
     schema:CreativeWork
 
-1.1.2 Ontology extensions (odta):
+
+###1.1.2 Ontology extensions (odta):
 
 Properties:
 
@@ -129,14 +128,15 @@ Enumerations for schema:BedType:
     odta:KingSizeBed
     odta:SingleBed
 
-1.2 Screenshot of data in BMS
+
+###1.2 Screenshot of data in BMS
 
  
 https://user-images.githubusercontent.com/59933743/186424893-93313772-1ba0-411b-a305-adfad6d9145b.png
 
 
  
-1.3 Example JSON-LD of data
+###1.3 Example JSON-LD of data
 
  
 {
