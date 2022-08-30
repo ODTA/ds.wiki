@@ -1686,6 +1686,8 @@ Properties:
     schema:advanceBookingRequirement
 
 Types:
+     
+    None
  
 ### 6.1.2 Ontology extensions (odta):
 
@@ -1728,7 +1730,7 @@ Enumeration for TranportationModeEnumeration:
 
 ### 6.2 Screenshot of data in BMS
 
-https://user-images.githubusercontent.com/59933743/186429874-5722e08e-20e9-4d86-8e89-dc51f1d197ac.png
+![Image](https://user-images.githubusercontent.com/59933743/186429874-5722e08e-20e9-4d86-8e89-dc51f1d197ac.png)
 
 
 ### 6.3 Example JSON-LD of data
