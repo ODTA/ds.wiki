@@ -138,102 +138,102 @@ https://user-images.githubusercontent.com/59933743/186424893-93313772-1ba0-411b-
  
 ### 1.3 Example JSON-LD of data
 
- 
-`{`
-    `"@graph": [`
-        `{`
-            `"@id": "http://onlim.com/entity/genID_e922f5d0-99df-4579-8a65-a1502d9bf63a",`
-            `"@type": "schema:LodgingBusiness",`
-            `"schema:address": {`
-                `"@id": "http://onlim.com/entity/genID_390a0ef7-45ec-425c-a4d9-98ff65c6b1a7",`
-                `"@type": "schema:PostalAddress",`
-                `"schema:addressCountry": "Austria",`
-                `"schema:addressLocality": "Vienna",`
-                `"schema:postalCode": "1300",`
-                `"schema:streetAddress": "Einfahrtsstrasse 1- 3"`
-            `},`
-            `"schema:availableLanguage": {`
-                `"@id": "http://onlim.com/entity/genID_fedcf843-4e0d-4eb7-864f-d5b4db6f0754",`
-                `"@type": "schema:Language",`
-                `"schema:name": "German, English, Italian, Franch"`
-            `},`
-            `"schema:checkinTime": {`
-                `"@type": "xsd:dateTime",`
-                `"@value": "2022-01-01T14:00:00.000Z"`
-            `},`
-            `"schema:checkoutTime": {`
-                `"@type": "xsd:dateTime",`
-                `"@value": "2022-12-31T11:00:00.000Z"`
-            `},`
-            `"schema:currenciesAccepted": "EUR, GBP, USD, CHF",`
-            `"schema:description": "Keeping both our guests and staff safe is one of our biggest priorities. For this reason certain services or amenities may not be available, or only available on request, at this hotel during your stay. For specific information on these restrictions, please contact the hotel directly. We apologize for any inconveniences this may cause. Learn more about what NH Hotel Group is doing to make all our guests, employees and suppliers feel safe by clicking on the link below.",`
-            `"schema:email": "nhviennaairport@nh-hotels.com",`
-            `"schema:faxNumber": "+49 30 22388599",`
-            `"schema:geo": {`
-                `"@id": "http://onlim.com/entity/genID_68491ac1-374e-4d52-84c2-2bb3ce81f93a",`
-                `"@type": "schema:GeoCoordinates",`
-                `"schema:latitude": {`
-                    `"@type": "xsd:double",`
-                    `"@value": "48.1216278"`
-                `},`
-                `"schema:longitude": {`
-                    `"@type": "xsd:double",`
-                    `"@value": "16.5630415"`
-                `}`
-            `},`
-            `"schema:hasMap": {`
-                `"@type": "xsd:anyURI",`
-                `"@value": "https://www.google.at/maps/place/Flughafen+Wien,+Einfahrts+Str.+1-3,+1300+Wien/@48.1216278,16.5630415,17z/data=!3m1!4b1!4m5!3m4!1s0x476c55ab46e052ab:0x8ed4a106abc9783e!8m2!3d48.1216278!4d16.5630415"`
-            `},`
-            `"schema:image": {`
-                `"@type": "xsd:anyURI",`
-                `"@value": "https://img.nh-hotels.net/AYX3/pKyq3/original/F_NH_wien-airport_006_2000x805-0_400.jpg?output-quality=80&resize=1110:*&composite-to=center,center%7C1110:380&background-color=white"`
-            `},`
-            `"schema:name": "NH Vienna Airport Conference Center",`
-            `"schema:paymentAccepted": "Cash, VISA, MASTERCARD",`
-            `"schema:petsAllowed": "Allowed",`
-            `"schema:priceRange": "75-400 EUR",`
-            `"schema:starRating": {`
-                `"@id": "http://onlim.com/entity/genID_fa244361-73c0-463d-9f9a-bec754ee1fe2",`
-                `"@type": "schema:Rating",`
-                `"schema:bestRating": {`
-                    `"@type": "xsd:double",`
-                    `"@value": "5"`
-                `},`
-                `"schema:description": "Tripadvisor Traveler Rating",`
-                `"schema:ratingValue": {`
-                    `"@type": "xsd:double",`
-                    `"@value": "4.2"`
-                `},`
-                `"schema:url": {`
-                    `"@type": "xsd:anyURI",`
-                    `"@value": "https://www.nh-hotels.de/hotel/nh-vienna-airport-conference-center/hotelbewertungen"`
-                `},`
-                `"schema:worstRating": {`
-                    `"@type": "xsd:double",`
-                    `"@value": "1"`
-                `}`
-            `},`
-            `"schema:telephone": "+43 1 701510",`
-            `"schema:url": {`
-                `"@type": "xsd:anyURI",`
-                `"@value": "https://www.nh-hotels.com/hotel/nh-vienna-airport-conference-center"`
-            `},`
-            `"ds:compliesWith": {`
-                `"@id": "https://semantify.it/ds/1ygSIMu-J"`
-            `}`
-        `}`
-    `],`
-    `"@context": {`
-        `"ds": "https://vocab.sti2.at/ds/",`
-        `"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",`
-        `"rdfs": "http://www.w3.org/2000/01/rdf-schema#",`
-        `"schema": "https://schema.org/",`
-        `"sh": "http://www.w3.org/ns/shacl#",`
-        `"xsd": "http://www.w3.org/2001/XMLSchema#"`
-    `}`
-`}`
- 
+```json 
+{
+    "@graph": [
+        {
+            "@id": "http://onlim.com/entity/genID_e922f5d0-99df-4579-8a65-a1502d9bf63a",
+            "@type": "schema:LodgingBusiness",
+            "schema:address": {
+                "@id": "http://onlim.com/entity/genID_390a0ef7-45ec-425c-a4d9-98ff65c6b1a7",
+                "@type": "schema:PostalAddress",
+                "schema:addressCountry": "Austria",
+                "schema:addressLocality": "Vienna",
+                "schema:postalCode": "1300",
+                "schema:streetAddress": "Einfahrtsstrasse 1- 3"
+            },
+            "schema:availableLanguage": {
+                "@id": "http://onlim.com/entity/genID_fedcf843-4e0d-4eb7-864f-d5b4db6f0754",
+                "@type": "schema:Language",
+                "schema:name": "German, English, Italian, Franch"
+            },
+            "schema:checkinTime": {
+                "@type": "xsd:dateTime",
+                "@value": "2022-01-01T14:00:00.000Z"
+            },
+            "schema:checkoutTime": {
+                "@type": "xsd:dateTime",
+                "@value": "2022-12-31T11:00:00.000Z"
+            },
+            "schema:currenciesAccepted": "EUR, GBP, USD, CHF",
+            "schema:description": "Keeping both our guests and staff safe is one of our biggest priorities. For this reason certain services or amenities may not be available, or only available on request, at this hotel during your stay. For specific information on these restrictions, please contact the hotel directly. We apologize for any inconveniences this may cause. Learn more about what NH Hotel Group is doing to make all our guests, employees and suppliers feel safe by clicking on the link below.",
+            "schema:email": "nhviennaairport@nh-hotels.com",
+            "schema:faxNumber": "+49 30 22388599",
+            "schema:geo": {
+                "@id": "http://onlim.com/entity/genID_68491ac1-374e-4d52-84c2-2bb3ce81f93a",
+                "@type": "schema:GeoCoordinates",
+                "schema:latitude": {
+                    "@type": "xsd:double",
+                    "@value": "48.1216278"
+                },
+                "schema:longitude": {
+                    "@type": "xsd:double",
+                    "@value": "16.5630415"
+                }
+            },
+            "schema:hasMap": {
+                "@type": "xsd:anyURI",
+                "@value": "https://www.google.at/maps/place/Flughafen+Wien,+Einfahrts+Str.+1-3,+1300+Wien/@48.1216278,16.5630415,17z/data=!3m1!4b1!4m5!3m4!1s0x476c55ab46e052ab:0x8ed4a106abc9783e!8m2!3d48.1216278!4d16.5630415"
+            },
+            "schema:image": {
+                "@type": "xsd:anyURI",
+                "@value": "https://img.nh-hotels.net/AYX3/pKyq3/original/F_NH_wien-airport_006_2000x805-0_400.jpg?output-quality=80&resize=1110:*&composite-to=center,center%7C1110:380&background-color=white"
+            },
+            "schema:name": "NH Vienna Airport Conference Center",
+            "schema:paymentAccepted": "Cash, VISA, MASTERCARD",
+            "schema:petsAllowed": "Allowed",
+            "schema:priceRange": "75-400 EUR",
+            "schema:starRating": {
+                "@id": "http://onlim.com/entity/genID_fa244361-73c0-463d-9f9a-bec754ee1fe2",
+                "@type": "schema:Rating",
+                "schema:bestRating": {
+                    "@type": "xsd:double",
+                    "@value": "5"
+                },
+                "schema:description": "Tripadvisor Traveler Rating",
+                "schema:ratingValue": {
+                    "@type": "xsd:double",
+                    "@value": "4.2"
+                },
+                "schema:url": {
+                    "@type": "xsd:anyURI",
+                    "@value": "https://www.nh-hotels.de/hotel/nh-vienna-airport-conference-center/hotelbewertungen"
+                },
+                "schema:worstRating": {
+                    "@type": "xsd:double",
+                    "@value": "1"
+                }
+            },
+            "schema:telephone": "+43 1 701510",
+            "schema:url": {
+                "@type": "xsd:anyURI",
+                "@value": "https://www.nh-hotels.com/hotel/nh-vienna-airport-conference-center"
+            },
+            "ds:compliesWith": {
+                "@id": "https://semantify.it/ds/1ygSIMu-J"
+            }
+        }
+    ],
+    "@context": {
+        "ds": "https://vocab.sti2.at/ds/",
+        "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+        "schema": "https://schema.org/",
+        "sh": "http://www.w3.org/ns/shacl#",
+        "xsd": "http://www.w3.org/2001/XMLSchema#"
+    }
+}
+``` 
 2 [RC] Besuchermanagement #4
 
  
@@ -311,7 +311,7 @@ https://user-images.githubusercontent.com/59933743/186428298-dc2f6fd4-38a8-429b-
 
  
 2.3 Example JSON-LD of data
-
+```json 
 {
     "@graph": [
         {
@@ -403,7 +403,7 @@ https://user-images.githubusercontent.com/59933743/186428298-dc2f6fd4-38a8-429b-
         "void": "http://rdfs.org/ns/void#"
     }
 }
-
+```
  
 3 [RC] Events #5
 
@@ -586,7 +586,7 @@ https://user-images.githubusercontent.com/59933743/186428537-d4c2712d-be4b-4729-
 
 
 3.3 Example JSON-LD of data
-
+```json 
 {
     "@graph": [
         {
@@ -667,7 +667,7 @@ https://user-images.githubusercontent.com/59933743/186428537-d4c2712d-be4b-4729-
         "void": "http://rdfs.org/ns/void#"
     }
 }
-
+```
  
 4 [RC] PostalAddress #6
 
@@ -699,7 +699,7 @@ https://user-images.githubusercontent.com/59933743/186428719-a9b5d3f3-597f-48f1-
 
  
 4.3 Example JSON-LD of data
-
+```json 
 {
     "@graph": [{
       "@id": "http://onlim.com/entity/genID_7cf3d101-f246-43bf-b13a-cf4e8465cb1f",
@@ -753,7 +753,7 @@ https://user-images.githubusercontent.com/59933743/186428719-a9b5d3f3-597f-48f1-
     "void": "http://rdfs.org/ns/void#"
   }
 }
-
+```
 
 5 [RC] TouristAttraction #7
 
@@ -906,7 +906,7 @@ https://user-images.githubusercontent.com/59933743/186429507-89bebd01-fe52-4186-
 
  
 LandmarksOrHistoricalBuilding
-
+```json 
 {
     "@graph": [
         {
@@ -976,9 +976,10 @@ LandmarksOrHistoricalBuilding
         "void": "http://rdfs.org/ns/void#"
     }
 }
-
+```
  
 CaveOrMine
+```json 
 {
     "@graph": [
         {
@@ -1051,9 +1052,10 @@ CaveOrMine
         "void": "http://rdfs.org/ns/void#"
     }
 }
-
+```
  
 CongressCenter
+```json 
 {
     "@graph": [
         {
@@ -1110,8 +1112,9 @@ CongressCenter
         "void": "http://rdfs.org/ns/void#"
     }
 }
- 
+``` 
 HealthResort
+```json 
 {
     "@graph": [
         {
@@ -1171,9 +1174,10 @@ HealthResort
         "void": "http://rdfs.org/ns/void#"
     }
 }
-
+```
  
 NatureAttraction
+```json 
 {
     "@graph": [
         {
@@ -1230,8 +1234,9 @@ NatureAttraction
         "void": "http://rdfs.org/ns/void#"
     }
 }
- 
+```
 Sauna
+```json 
 {
     "@graph": [
         {
@@ -1296,9 +1301,10 @@ Sauna
         "void": "http://rdfs.org/ns/void#"
     }
 }
-
+```
  
 TechnicalTouristAttraction
+```json 
 {
     "@graph": [
         {
@@ -1356,9 +1362,10 @@ TechnicalTouristAttraction
         "void": "http://rdfs.org/ns/void#"
     }
 }
-
+```
  
 PublicSwimmingPool
+```json 
 {
     "@graph": [
         {
@@ -1421,9 +1428,10 @@ PublicSwimmingPool
         "void": "http://rdfs.org/ns/void#"
     }
 }
- 
+``` 
 
 EventVenue
+```json 
 {
     "@graph": [
         {
@@ -1486,11 +1494,10 @@ EventVenue
         "void": "http://rdfs.org/ns/void#"
     }
 }
-
+```
 
 TouristAttraction
-
- 
+```json  
 {
     "@graph": [
         {
@@ -1576,11 +1583,10 @@ TouristAttraction
         "void": "http://rdfs.org/ns/void#"
     }
 }
-
+```
 
 TouristAttraction as MTE Place & LocalBusiness
-
- 
+```json  
 {
     "@graph": [
         {
@@ -1666,7 +1672,7 @@ TouristAttraction as MTE Place & LocalBusiness
         "void": "http://rdfs.org/ns/void#"
     }
 }
-
+```
  
 6 [RC] TouristTrip #8
 
@@ -1729,8 +1735,7 @@ https://user-images.githubusercontent.com/59933743/186429874-5722e08e-20e9-4d86-
 
 
 6.3 Example JSON-LD of data
-
- 
+```json  
 {
     "@graph": [
         {
@@ -1810,7 +1815,7 @@ https://user-images.githubusercontent.com/59933743/186429874-5722e08e-20e9-4d86-
         "void": "http://rdfs.org/ns/void#"
     }
 }
-
+```
  
 7 [RC] City #9
 
@@ -1854,8 +1859,7 @@ Enumeration for:
 https://user-images.githubusercontent.com/59933743/186430090-c486bf73-fe21-43fb-8981-86ae61cc7801.png
  
 7.3 Example JSON-LD of data
-
- 
+```json 
 {
     "@graph": [
         {
@@ -1907,7 +1911,7 @@ https://user-images.githubusercontent.com/59933743/186430090-c486bf73-fe21-43fb-
         "xsd": "http://www.w3.org/2001/XMLSchema#"
     }
 }
-
+```
  
 8 [RC] FoodEstablishment #10
 
@@ -1960,7 +1964,7 @@ Enumeration for:
 https://user-images.githubusercontent.com/59933743/186430285-e27c60d1-2ee1-4330-8065-f96ef07a6b47.png
  
 8.3 Example JSON-LD of data
-
+```json 
 {
     "@graph": [
         {
@@ -2103,8 +2107,7 @@ https://user-images.githubusercontent.com/59933743/186430285-e27c60d1-2ee1-4330-
         "xsd": "http://www.w3.org/2001/XMLSchema#"
     }
 }
-
- 
+```
  
 9 [RC] LodgingBusiness #11
 
@@ -2162,7 +2165,7 @@ Enumeration for:
 https://user-images.githubusercontent.com/59933743/186430425-9bb831ec-07fa-406d-969e-a47569a74a72.png
 
 9.3 Example JSON-LD of data
-
+```json 
 {
     "@graph": [
         {
@@ -2294,7 +2297,7 @@ https://user-images.githubusercontent.com/59933743/186430425-9bb831ec-07fa-406d-
         "xsd": "http://www.w3.org/2001/XMLSchema#"
     }
 }
-
+```
  
 10 [RC] Offer #12
 
@@ -2337,7 +2340,7 @@ Enumeration for:
 https://user-images.githubusercontent.com/59933743/186430565-f8b9074a-fccd-46ba-9235-534264d121da.png
 
 10.3 Example JSON-LD of data
-
+```json 
 {
     "@graph": [
         {
@@ -2404,7 +2407,7 @@ https://user-images.githubusercontent.com/59933743/186430565-f8b9074a-fccd-46ba-
         "xsd": "http://www.w3.org/2001/XMLSchema#"
     }
 }
-
+```
  
 11 [RC] POI #13
 
@@ -2451,7 +2454,7 @@ Enumeration for:
 https://user-images.githubusercontent.com/59933743/186430683-24eb5268-13a7-4256-b71e-ff61a43b55d0.png
  
 11.3 Example JSON-LD of data
-
+```json 
 {
     "@graph": [
         {
@@ -2556,7 +2559,7 @@ https://user-images.githubusercontent.com/59933743/186430683-24eb5268-13a7-4256-
         "odta": "https://odta.io/voc/"
     }
 }
-
+```
  
 12 [RC] Trail #14
 
@@ -2605,7 +2608,7 @@ Enumeration for:
 https://user-images.githubusercontent.com/59933743/186430807-fd14767e-7552-4b63-9b98-2a12f8d19ae3.png
 
 12.3 Example JSON-LD of data
-
+```json 
 {
     "@graph": [
         {
@@ -2654,6 +2657,7 @@ https://user-images.githubusercontent.com/59933743/186430807-fd14767e-7552-4b63-
         "odta": "https://odta.io/voc/"
     }
 }
+```
 
 13 [RC] Event #15
 
@@ -2707,8 +2711,7 @@ Properties:
 https://user-images.githubusercontent.com/59933743/186430967-03a07167-b68f-43c3-aa3e-9b6e4eee4b5e.png
 
 13.3 Example JSON-LD of data
-
- 
+```json 
 {
     "@graph": [
         {
@@ -2769,3 +2772,4 @@ https://user-images.githubusercontent.com/59933743/186430967-03a07167-b68f-43c3-
         "xsd": "http://www.w3.org/2001/XMLSchema#"
     }
 }
+```
