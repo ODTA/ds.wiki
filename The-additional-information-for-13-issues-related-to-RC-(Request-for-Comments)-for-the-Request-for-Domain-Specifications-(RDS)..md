@@ -234,15 +234,15 @@ https://user-images.githubusercontent.com/59933743/186424893-93313772-1ba0-411b-
     }
 }
 ``` 
-2 [RC] Besuchermanagement #4
+# 2 [RC] Besuchermanagement #4
 
  
 
 Link to Github: https://github.com/ODTA/ds/issues/4
 
  
-2.1 Fact sheet:
-2.1.1 Native Schema.org
+### 2.1 Fact sheet:
+### 2.1.1 Native Schema.org
 
 Properties:
 
@@ -255,12 +255,12 @@ Properties:
     schema:maximumAttendeeCapacity
 
  
-
 Types:
 
     schema:PropertyValue
+    odta:OccupancyMeasurementSpecification
 
-2.1.2 Ontology extensions (odta):
+### 2.1.2 Ontology extensions (odta):
 
 Properties:
 
@@ -303,14 +303,14 @@ Enumerations for odta:MeasurementTechniqueEnumeration:
     SoftwareBased
 
  
-2.2 Screenshot of data in BMS
+### 2.2 Screenshot of data in BMS
 
  
 https://user-images.githubusercontent.com/59933743/186428298-dc2f6fd4-38a8-429b-8bd2-7751bf3ba1e6.png
 
 
  
-2.3 Example JSON-LD of data
+### 2.3 Example JSON-LD of data
 ```json 
 {
     "@graph": [
@@ -405,13 +405,12 @@ https://user-images.githubusercontent.com/59933743/186428298-dc2f6fd4-38a8-429b-
 }
 ```
  
-3 [RC] Events #5
+# 3 [RC] Events #5
 
 Link to Github: https://github.com/ODTA/ds/issues/5
-
  
-3.1 Fact sheet:
-3.1.1 Native Schema.org
+### 3.1 Fact sheet:
+### 3.1.1 Native Schema.org
 
 Properties:
 
@@ -420,7 +419,9 @@ Properties:
     schema:advanceBookingRequirement
 
 Types:
-3.1.2 Ontology extensions (odta):
+    None
+
+### 3.1.2 Ontology extensions (odta):
 
 Properties:
 
@@ -580,12 +581,12 @@ Enumeration for SaleEvent instances
     SpringMarket
     WeddingFair
 
-3.2 Screenshot of data in BMS
+### 3.2 Screenshot of data in BMS
 
 https://user-images.githubusercontent.com/59933743/186428537-d4c2712d-be4b-4729-9524-eb0c6281360f.png
 
 
-3.3 Example JSON-LD of data
+### 3.3 Example JSON-LD of data
 ```json 
 {
     "@graph": [
@@ -669,36 +670,34 @@ https://user-images.githubusercontent.com/59933743/186428537-d4c2712d-be4b-4729-
 }
 ```
  
-4 [RC] PostalAddress #6
+# 4 [RC] PostalAddress #6
 
 Link to Github: https://github.com/ODTA/ds/issues/6
-
  
-4.1 Fact sheet:
-4.1.1 Native Schema.org
+### 4.1 Fact sheet:
+### 4.1.1 Native Schema.org
 
 Properties: 
-
+     None
 
 Types:
       
      schema:PostalAddress
 
-4.1.2 Ontology extensions (odta):
+### 4.1.2 Ontology extensions (odta):
 
 Properties:
       
      odta:addressDistrict
 
-Enumeration for:
-4.2 Screenshot of data in BMS
+Enumeration:
+     None
 
- 
+### 4.2 Screenshot of data in BMS
+
 https://user-images.githubusercontent.com/59933743/186428719-a9b5d3f3-597f-48f1-8690-023158be473c.png
 
-
- 
-4.3 Example JSON-LD of data
+### 4.3 Example JSON-LD of data
 ```json 
 {
     "@graph": [{
@@ -755,13 +754,13 @@ https://user-images.githubusercontent.com/59933743/186428719-a9b5d3f3-597f-48f1-
 }
 ```
 
-5 [RC] TouristAttraction #7
+# 5 [RC] TouristAttraction #7
 
 Link to Github: https://github.com/ODTA/ds/issues/7
 
- 
-5.1 Fact sheet:
-5.1.1 Native Schema.org
+### 5.1 Fact sheet:
+### 5.1.1 Native Schema.org
+
 Properties:
 
     schema:additionalType
@@ -785,7 +784,7 @@ Properties:
     schema:maximumAttendeeCapacity
 
  
-5.1.2 Ontology extensions (odta):
+### 5.1.2 Ontology extensions (odta):
 
 Properties:
 
@@ -834,7 +833,7 @@ Enumeration for odta:TransportationModeEnumeration:
     BySegway
     ByEScooter
 
-5.2 Screenshots of data in BMS
+### 5.2 Screenshots of data in BMS
 
 LandmarksOrHistoricalBuilding
 
@@ -902,7 +901,7 @@ TouristAttraction as MTE Place & LocalBusiness
 https://user-images.githubusercontent.com/59933743/186429507-89bebd01-fe52-4186-a191-b75b788f63cf.png
 
 
-5.3 Example JSON-LD of data
+### 5.3 Example JSON-LD of data
 
  
 LandmarksOrHistoricalBuilding
@@ -1674,13 +1673,12 @@ TouristAttraction as MTE Place & LocalBusiness
 }
 ```
  
-6 [RC] TouristTrip #8
+# 6 [RC] TouristTrip #8
 
 Link to Github: https://github.com/ODTA/ds/issues/8
-
  
-6.1 Fact sheet:
-6.1.1 Native Schema.org
+### 6.1 Fact sheet:
+### 6.1.1 Native Schema.org
 
 Properties:
 
@@ -1688,9 +1686,8 @@ Properties:
     schema:advanceBookingRequirement
 
 Types:
-
  
-6.1.2 Ontology extensions (odta):
+### 6.1.2 Ontology extensions (odta):
 
 Properties:
 
@@ -1729,12 +1726,12 @@ Enumeration for TranportationModeEnumeration:
     BySegway
     ByEScooter
 
-6.2 Screenshot of data in BMS
+### 6.2 Screenshot of data in BMS
 
 https://user-images.githubusercontent.com/59933743/186429874-5722e08e-20e9-4d86-8e89-dc51f1d197ac.png
 
 
-6.3 Example JSON-LD of data
+### 6.3 Example JSON-LD of data
 ```json  
 {
     "@graph": [
@@ -1817,13 +1814,13 @@ https://user-images.githubusercontent.com/59933743/186429874-5722e08e-20e9-4d86-
 }
 ```
  
-7 [RC] City #9
+# 7 [RC] City #9
 
 Link to Github: https://github.com/ODTA/ds/issues/9
 
-7.1 Fact sheet:
+### 7.1 Fact sheet:
 
-7.1.1 Native Schema.org
+### 7.1.1 Native Schema.org
 
 Properties:
 
@@ -1846,19 +1843,21 @@ Properties:
     schema:url
 
 Types:
+    None
 
- 
-7.1.2 Ontology extensions (odta):
+### 7.1.2 Ontology extensions (odta):
 
 Properties:
+    None
 
 Enumeration for:
+    None
 
-7.2 Screenshot of data in BMS
+### 7.2 Screenshot of data in BMS
 
 https://user-images.githubusercontent.com/59933743/186430090-c486bf73-fe21-43fb-8981-86ae61cc7801.png
  
-7.3 Example JSON-LD of data
+### 7.3 Example JSON-LD of data
 ```json 
 {
     "@graph": [
@@ -1913,13 +1912,13 @@ https://user-images.githubusercontent.com/59933743/186430090-c486bf73-fe21-43fb-
 }
 ```
  
-8 [RC] FoodEstablishment #10
+# 8 [RC] FoodEstablishment #10
 
 Link to Github: https://github.com/ODTA/ds/issues/10
 
-8.1 Fact sheet:
+### 8.1 Fact sheet:
 
-8.1.1 Native Schema.org
+### 8.1.1 Native Schema.org
 
 Properties:
 
@@ -1951,19 +1950,21 @@ Properties:
     schema:url
 
 Types:
-
+    None
  
-8.1.2 Ontology extensions (odta):
+### 8.1.2 Ontology extensions (odta):
 
 Properties:
+    None
 
 Enumeration for:
+    None
 
-8.2 Screenshot of data in BMS
+### 8.2 Screenshot of data in BMS
 
 https://user-images.githubusercontent.com/59933743/186430285-e27c60d1-2ee1-4330-8065-f96ef07a6b47.png
  
-8.3 Example JSON-LD of data
+### 8.3 Example JSON-LD of data
 ```json 
 {
     "@graph": [
@@ -2109,13 +2110,12 @@ https://user-images.githubusercontent.com/59933743/186430285-e27c60d1-2ee1-4330-
 }
 ```
  
-9 [RC] LodgingBusiness #11
+# 9 [RC] LodgingBusiness #11
 
 Link to Github: https://github.com/ODTA/ds/issues/11
 
-9.1 Fact sheet:
-
-9.1.1 Native Schema.org
+### 9.1 Fact sheet:
+### 9.1.1 Native Schema.org
 
 Properties:
 
@@ -2152,19 +2152,21 @@ Properties:
     schema:url
 
 Types:
-
+    None
  
-9.1.2 Ontology extensions (odta):
+### 9.1.2 Ontology extensions (odta):
 
 Properties:
+    None
 
 Enumeration for:
+    None
 
-9.2 Screenshot of data in BMS
+### 9.2 Screenshot of data in BMS
 
 https://user-images.githubusercontent.com/59933743/186430425-9bb831ec-07fa-406d-969e-a47569a74a72.png
 
-9.3 Example JSON-LD of data
+### 9.3 Example JSON-LD of data
 ```json 
 {
     "@graph": [
@@ -2299,13 +2301,12 @@ https://user-images.githubusercontent.com/59933743/186430425-9bb831ec-07fa-406d-
 }
 ```
  
-10 [RC] Offer #12
+# 10 [RC] Offer #12
 
 Link to Github: https://github.com/ODTA/ds/issues/12
 
-10.1 Fact sheet:
-
-10.1.1 Native Schema.org
+### 10.1 Fact sheet:
+### 10.1.1 Native Schema.org
 
 Properties:
 
@@ -2327,19 +2328,21 @@ Properties:
     schema:validThrough
 
 Types:
-
+    None
  
-10.1.2 Ontology extensions (odta):
+### 10.1.2 Ontology extensions (odta):
 
 Properties:
+    None
 
 Enumeration for:
+    None
 
-10.2 Screenshot of data in BMS 
+### 10.2 Screenshot of data in BMS 
 
 https://user-images.githubusercontent.com/59933743/186430565-f8b9074a-fccd-46ba-9235-534264d121da.png
 
-10.3 Example JSON-LD of data
+### 10.3 Example JSON-LD of data
 ```json 
 {
     "@graph": [
@@ -2409,13 +2412,12 @@ https://user-images.githubusercontent.com/59933743/186430565-f8b9074a-fccd-46ba-
 }
 ```
  
-11 [RC] POI #13
+# 11 [RC] POI #13
 
 Link to Github: https://github.com/ODTA/ds/issues/13
  
-11.1 Fact sheet:
-
-11.1.1 Native Schema.org
+### 11.1 Fact sheet:
+### 11.1.1 Native Schema.org
 
 Properties:
 
@@ -2441,19 +2443,21 @@ Properties:
     schema:url
 
 Types:
-
+    None
  
-11.1.2 Ontology extensions (odta):
+### 11.1.2 Ontology extensions (odta):
 
 Properties:
+    None
 
 Enumeration for:
+    None
 
-11.2 Screenshot of data in BMS
+### 11.2 Screenshot of data in BMS
 
 https://user-images.githubusercontent.com/59933743/186430683-24eb5268-13a7-4256-b71e-ff61a43b55d0.png
  
-11.3 Example JSON-LD of data
+### 11.3 Example JSON-LD of data
 ```json 
 {
     "@graph": [
@@ -2561,14 +2565,12 @@ https://user-images.githubusercontent.com/59933743/186430683-24eb5268-13a7-4256-
 }
 ```
  
-12 [RC] Trail #14
+# 12 [RC] Trail #14
 
 Link to Github: https://github.com/ODTA/ds/issues/3
 
- 
-12.1 Fact sheet:
-
-12.1.1 Native Schema.org
+### 12.1 Fact sheet:
+### 12.1.1 Native Schema.org
 
 Properties:
 
@@ -2589,9 +2591,9 @@ Properties:
     schema:url
 
 Types:
-
+    None
  
-12.1.2 Ontology extensions (odta):
+### 12.1.2 Ontology extensions (odta):
 
 Properties:
 
@@ -2602,12 +2604,13 @@ Properties:
     odta:wayPoint
 
 Enumeration for:
+    None
 
-12.2 Screenshot of data in BMS
+### 12.2 Screenshot of data in BMS
  
 https://user-images.githubusercontent.com/59933743/186430807-fd14767e-7552-4b63-9b98-2a12f8d19ae3.png
 
-12.3 Example JSON-LD of data
+### 12.3 Example JSON-LD of data
 ```json 
 {
     "@graph": [
@@ -2659,14 +2662,12 @@ https://user-images.githubusercontent.com/59933743/186430807-fd14767e-7552-4b63-
 }
 ```
 
-13 [RC] Event #15
+# 13 [RC] Event #15
 
 Link to Github: https://github.com/ODTA/ds/issues/3
 
- 
-13.1 Fact sheet:
-
-13.1.1 Native Schema.org
+### 13.1 Fact sheet:
+### 13.1.1 Native Schema.org
 
 Properties:
 
@@ -2700,17 +2701,17 @@ Properties:
     schema:typicalAgeRange
     schema:url
 
-13.1.2 Ontology extensions (schema):
+### 13.1.2 Ontology extensions (schema):
 
 Properties:
 
     schema:sdLicense
 
-13.2 Screenshot of data in BMS
+### 13.2 Screenshot of data in BMS
 
 https://user-images.githubusercontent.com/59933743/186430967-03a07167-b68f-43c3-aa3e-9b6e4eee4b5e.png
 
-13.3 Example JSON-LD of data
+### 13.3 Example JSON-LD of data
 ```json 
 {
     "@graph": [
