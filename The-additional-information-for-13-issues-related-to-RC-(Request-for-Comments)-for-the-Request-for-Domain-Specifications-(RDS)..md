@@ -1,83 +1,83 @@
 This is additional information for 13 issues related to RC (Request for Comments) for the Request for Domain Specifications (RDS) on certain types (13 of them) containing the screenshot of data in Onlim editor and JSON format.
 
-##  1 [RC] Accommodation/LodgingBusiness #3 
+## 1 [RC] Accommodation/LodgingBusiness #3 
    * 1.1 Fact sheet
    * 1.1.1 Native schema.org
    * 1.1.2 Ontology extensions (odta)
    * 1.2 Screenshot of data in BMS
    * 1.3 Example JSON-LD of data
-* 2 [RC] Besuchermanagement #4
-   2.1 Fact sheet
-   2.1.1 Native Schema.org
-   2.1.2 Ontology extensions (odta)
-   2.2 Screenshot of data in BMS
-   2.3 Example JSON-LD of data
-* 3 [RC] Events #5
-   3.1 Fact sheet
-   3.1.1 Native Schema.org
-   3.1.2 Ontology extensions (odta)
-   3.2 Screenshot of data in BMS
-   3.3 Example JSON-LD of data
-* 4 [RC] PostalAddress #6
-   4.1 Fact sheet
-   4.1.1 Native Schema.org
-   4.1.2 Ontology extensions (odta)
-   4.2 Screenshot of data in BMS
-   4.3 Example JSON-LD of data
-* 5 [RC] TouristAttraction #7
-   5.1 Fact sheet
-   5.1.1 Native Schema.org
-   5.1.2 Ontology extensions (odta)
-   5.2 Screenshot of data in BMS
-   5.3 Example JSON-LD of data
-* 6 [RC] TouristTrip #8
-   6.1 Fact sheet
-   6.1.1 Native Schema.org
-   6.1.2 Ontology extensions (odta)
-   6.2 Screenshot of data in BMS
-   6.3 Example JSON-LD of data
-* 7 [RC] City #9
-   7.1 Fact sheet
-   7.1.1 Native Schema.org
-   7.1.2 Ontology extensions (odta)
-   7.2 Screenshot of data in BMS
-   7.3 Example JSON-LD of data
-* 8 [RC] FoodEstablishment #10
-   8.1 Fact sheet
-   8.1.1 Native Schema.org
-   8.1.2 Ontology extensions (odta)
-   8.2 Screenshot of data in BMS
-   8.3 Example JSON-LD of data
-* 9 [RC] LodgingBusiness #11
-   9.1 Fact sheet
-   9.1.1 Native Schema.org
-   9.1.2 Ontology extensions (odta)
-   9.2 Screenshot of data in BMS
-   9.3 Example JSON-LD of data
-* 10 [RC] Offer #12
-   10.1 Fact sheet
-   10.1.1 Native Schema.org
-   10.1.2 Ontology extensions (odta)
-   10.2 Screenshot of data in BMS
-   10.3 Example JSON-LD of data
-* 11 [RC] POI #13
-   11.1 Fact sheet
-   11.1.1 Native Schema.org
-   11.1.2 Ontology extensions (odta)
-   11.2 Screenshot of data in BMS
-   11.3 Example JSON-LD of data
-* 12 [RC] Trail #14
-   12.1 Fact sheet
-   12.1.1 Native Schema.org
-   12.1.2 Ontology extensions (odta)
-   12.2 Screenshot of data in BMS
-   12.3 Example JSON-LD of data
-* 13 [RC] Event #15
-   13.1 Fact sheet
-   13.1.1 Native Schema.org
-   13.1.2 Ontology extensions (schema)
-   13.2 Screenshot of data in BMS
-   13.3 Example JSON-LD of data
+## 2 [RC] Besuchermanagement #4
+   * 2.1 Fact sheet
+   * 2.1.1 Native Schema.org
+   * 2.1.2 Ontology extensions (odta)
+   * 2.2 Screenshot of data in BMS
+   * 2.3 Example JSON-LD of data
+## 3 [RC] Events #5
+   * 3.1 Fact sheet
+   * 3.1.1 Native Schema.org
+   * 3.1.2 Ontology extensions (odta)
+   * 3.2 Screenshot of data in BMS
+   * 3.3 Example JSON-LD of data
+## 4 [RC] PostalAddress #6
+   * 4.1 Fact sheet
+   * 4.1.1 Native Schema.org
+   * 4.1.2 Ontology extensions (odta)
+   * 4.2 Screenshot of data in BMS
+   * 4.3 Example JSON-LD of data
+## 5 [RC] TouristAttraction #7
+   * 5.1 Fact sheet
+   * 5.1.1 Native Schema.org
+   * 5.1.2 Ontology extensions (odta)
+   * 5.2 Screenshot of data in BMS
+   * 5.3 Example JSON-LD of data
+## 6 [RC] TouristTrip #8
+   * 6.1 Fact sheet
+   * 6.1.1 Native Schema.org
+   * 6.1.2 Ontology extensions (odta)
+   * 6.2 Screenshot of data in BMS
+   * 6.3 Example JSON-LD of data
+## 7 [RC] City #9
+   * 7.1 Fact sheet
+   * 7.1.1 Native Schema.org
+   * 7.1.2 Ontology extensions (odta)
+   * 7.2 Screenshot of data in BMS
+   * 7.3 Example JSON-LD of data
+## 8 [RC] FoodEstablishment #10
+   * 8.1 Fact sheet
+   * 8.1.1 Native Schema.org
+   * 8.1.2 Ontology extensions (odta)
+   * 8.2 Screenshot of data in BMS
+   * 8.3 Example JSON-LD of data
+## 9 [RC] LodgingBusiness #11
+   * 9.1 Fact sheet
+   * 9.1.1 Native Schema.org
+   * 9.1.2 Ontology extensions (odta)
+   * 9.2 Screenshot of data in BMS
+   * 9.3 Example JSON-LD of data
+## 10 [RC] Offer #12
+   * 10.1 Fact sheet
+   * 10.1.1 Native Schema.org
+   * 10.1.2 Ontology extensions (odta)
+   * 10.2 Screenshot of data in BMS
+   * 10.3 Example JSON-LD of data
+## 11 [RC] POI #13
+   * 11.1 Fact sheet
+   * 11.1.1 Native Schema.org
+   * 11.1.2 Ontology extensions (odta)
+   * 11.2 Screenshot of data in BMS
+   * 11.3 Example JSON-LD of data
+## 12 [RC] Trail #14
+   * 12.1 Fact sheet
+   * 12.1.1 Native Schema.org
+   * 12.1.2 Ontology extensions (odta)
+   * 12.2 Screenshot of data in BMS
+   * 12.3 Example JSON-LD of data
+## 13 [RC] Event #15
+   * 13.1 Fact sheet
+   * 13.1.1 Native Schema.org
+   * 13.1.2 Ontology extensions (schema)
+   * 13.2 Screenshot of data in BMS
+   * 13.3 Example JSON-LD of data
 
 1 [RC] Accommodation/LodgingBusiness #3
 
