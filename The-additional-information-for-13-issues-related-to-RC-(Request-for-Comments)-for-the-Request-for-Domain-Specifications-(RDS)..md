@@ -2,7 +2,7 @@ This is additional information for 13 issues related to RC (Request for Comments
 
 # Introduction
 
-Each DS section has the original name from [Issues](https://github.com/ODTA/ds/issues)containing the name and the number of issues with `#` sign. Each DS section starts with Github link of the given issue followed by a list of properties, classes, and enumerations that serves as a quick overview of given DS components (detailed explanation can be recalled in Github link).
+Each DS section has the original name from [Issues](https://github.com/ODTA/ds/issues) containing the name and the number of issues with `#` sign. Each DS section starts with Github link of the given issue followed by a list of properties, classes, and enumerations that serves as a quick overview of given DS components (detailed explanation can be recalled in Github link).
 
 ## 1 [RC] Accommodation/LodgingBusiness #3 
    * 1.1 Fact sheet
