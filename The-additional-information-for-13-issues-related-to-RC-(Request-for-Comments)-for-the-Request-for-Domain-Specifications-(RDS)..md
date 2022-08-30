@@ -2,7 +2,7 @@ This is additional information for 13 issues related to RC (Request for Comments
 
 # Introduction
 
-Each DS section has the original name from [Issues](https://github.com/ODTA/ds/issues) containing the name and the number of issues with `#` sign. Each DS section starts with Github link of the given issue, where the tabular representation of each RC can be checked, followed by a list of properties, classes, and enumerations that serves as a quick overview of given DS components (a detailed explanation can be recalled in Github link). Additionally, for each DS section, the data were generated in Onlim editor (BMS). The generated data is exported in JSON format and appended for the given DS section along with a screenshot of data in Onlim editor.
+Each DS section has the original name from [Issues](https://github.com/ODTA/ds/issues) containing the name and the number of issues with `#` sign. Each DS section starts with Github link of the given issue, where the tabular representation of each RC can be checked, followed by a list of properties, classes, and enumerations that serves as a quick overview of given DS components (a detailed explanation can be seen at the links in each issue). Additionally, for each DS section, the data were generated in Onlim editor (BMS). The generated data is exported in JSON format and appended for the given DS section along with a screenshot of data in Onlim editor.
 
 ## 1 [RC] Accommodation/LodgingBusiness #3 
    * 1.1 Fact sheet
