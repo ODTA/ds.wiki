@@ -1,11 +1,11 @@
 This is additional information for 13 issues related to RC (Request for Comments) for the Request for Domain Specifications (RDS) on certain types (13 of them) containing the screenshot of data in Onlim editor and JSON format.
 
 ##  1 [RC] Accommodation/LodgingBusiness #3 
-   1.1 Fact sheet
-   1.1.1 Native schema.org
-   1.1.2 Ontology extensions (odta)
-   1.2 Screenshot of data in BMS
-   1.3 Example JSON-LD of data
+   * 1.1 Fact sheet
+   * 1.1.1 Native schema.org
+   * 1.1.2 Ontology extensions (odta)
+   * 1.2 Screenshot of data in BMS
+   * 1.3 Example JSON-LD of data
 * 2 [RC] Besuchermanagement #4
    2.1 Fact sheet
    2.1.1 Native Schema.org
